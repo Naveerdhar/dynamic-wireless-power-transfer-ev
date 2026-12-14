@@ -2,6 +2,17 @@
 
 ![System architecture](assets/architecture.svg)
 
+```mermaid
+flowchart LR
+    A[Grid supply] --> B[Rectifier]
+    B --> C[High-frequency inverter]
+    C --> D[Segmented transmitter coils in road]
+    D -. magnetic resonance .-> E[Receiver coil on vehicle]
+    E --> F[Rectifier and regulator]
+    F --> G[Battery and motor drive]
+    H[Arduino + IR / ultrasonic sensing] -->|energise only occupied segment| D
+```
+
 > **Award:** 1st Prize — Innovation Space, EXVIT 2K26, STRIDES 2K26 National Level Technical Symposium, Department of EEE (9 January 2026).
 
 A B.Tech project (2026) by **Naveerdhar Karri**, B.Tech EEE student (pursuing) at Pragati University, a Design Thinking and Innovation project exploring how electric vehicles can receive power **wirelessly while moving**, using transmitter coils embedded in the road and a receiver coil fitted to the vehicle.
